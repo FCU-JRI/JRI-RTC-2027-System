@@ -1841,6 +1841,9 @@ package Project {
         requirement <'REQ-SUB-112'> '地面：發送解除安全指令' : SubsystemRequirement {
             doc /* 火箭位於發射位置後，地面次系統應能發送解除安全指令至航電次系統，作為儲能裝置釋放能量所需的第二個獨立事件。出處：火箭設計規範 V2 4.6.3、4.6.5。 */
         }
+        requirement <'REQ-MSN-001'> '酬載應搭載至少一組透明實驗容器，內裝工作液體且在全飛行過程中保持密封、不洩漏。' : MissionRequirement {
+            @Source { sourceDoc = "DOC-002"; }
+        }
     }
     #derivation connection { end #derive ::> Project::Requirements::'動態穩定度下限'; end #original ::> Project::NGOs::'火箭安全離架，並依序開啟減速傘與主傘'; }
     #derivation connection { end #derive ::> Project::Requirements::'離架穩定度上限'; end #original ::> Project::NGOs::'火箭安全離架，並依序開啟減速傘與主傘'; }
