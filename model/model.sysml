@@ -1847,6 +1847,7 @@ package Project {
         }
         requirement <'REQ-MSN-002'> '酬載應拍攝容器內液體運動影像。記錄時段至少涵蓋馬達燃盡前到開傘為止，影格率不低於 170 fps。' : MissionRequirement {
             @Source { sourceDoc = "DOC-002"; }
+            @LayerTag { layer = "mission"; }
         }
     }
     #derivation connection { end #derive ::> Project::Requirements::'動態穩定度下限'; end #original ::> Project::NGOs::'火箭安全離架，並依序開啟減速傘與主傘'; }
