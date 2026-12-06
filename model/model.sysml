@@ -1843,6 +1843,7 @@ package Project {
         }
         requirement <'REQ-MSN-001'> '酬載應搭載至少一組透明實驗容器，內裝工作液體且在全飛行過程中保持密封、不洩漏。' : MissionRequirement {
             @Source { sourceDoc = "DOC-002"; }
+            @LayerTag { layer = "mission"; }
         }
     }
     #derivation connection { end #derive ::> Project::Requirements::'動態穩定度下限'; end #original ::> Project::NGOs::'火箭安全離架，並依序開啟減速傘與主傘'; }
