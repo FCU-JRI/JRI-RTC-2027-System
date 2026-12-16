@@ -6647,8 +6647,8 @@
    "y": 4884
   },
   "Project__Verification__VER_ef_bc_9a_e9_9d_9c_e6_85_8b_e7_a9_a9_e5_ae_9a_e5_ba_a6_e8_a8_88_e7_ae_97": {
-   "x": 84,
-   "y": 4788
+   "x": 24,
+   "y": 5016
   },
   "Project__Verification__VER_ef_bc_9a_e9_9b_a2_e6_9e_b6_e9_80_9f_e5_ba_a6_e6_a8_a1_e6_93_ac": {
    "x": 372,
@@ -6979,6 +6979,110 @@
   "Project__Behavior___e8_ae_80_e5_8f_96_e4_b8_a6_e5_82_99_e4_bb_bd_e7_ae_ad_e4_b8_8a_e7_b4_80_e9_8c_84": {
    "x": 24,
    "y": 708
+  }
+ },
+ "p:Project::Structure::航電次系統": {
+  "tool:in": {
+   "x": 24,
+   "y": 60
+  },
+  "Project__Structure___e8_88_aa_e9_9b_bb_e6_ac_a1_e7_b3_bb_e7_b5_b1": {
+   "x": 504,
+   "y": 372
+  },
+  "Project__Behavior___e6_8b_8d_e6_94_9d_e7_ae_ad_e8_bc_89_e5_bd_b1_e5_83_8f": {
+   "x": 24,
+   "y": 708
+  },
+  "Project__Behavior___e8_a8_98_e9_8c_84_e9_a3_9b_e8_a1_8c_e6_95_b8_e6_93_9a": {
+   "x": 372,
+   "y": 708
+  },
+  "Project__Behavior___e5_81_b5_e6_b8_ac_e9_a0_82_e9_bb_9e_e4_b8_a6_e8_a7_b8_e7_99_bc_e6_b8_9b_e9_80_9f_e5_82_98": {
+   "x": 720,
+   "y": 708
+  },
+  "Project__Behavior___e5_81_b5_e6_b8_ac_e4_b8_bb_e5_82_98_e9_ab_98_e5_ba_a6_e4_b8_a6_e8_a7_b8_e7_99_bc_e4_b8_bb_e5_82_98": {
+   "x": 1068,
+   "y": 708
+  },
+  "Project__Behavior___e5_81_b5_e6_b8_ac_e6_bf_ba_e8_90_bd_e4_b8_a6_e5_ae_89_e5_85_a8_e5_8c_96_e5_84_b2_e8_83_bd_e8_a3_9d_e7_bd_ae": {
+   "x": 24,
+   "y": 828
+  },
+  "Project__Behavior___e4_bf_9d_e8_ad_b7_e8_88_aa_e9_9b_bb_e7_b4_80_e9_8c_84": {
+   "x": 372,
+   "y": 828
+  }
+ },
+ "rest": {
+  "Project__Structure___e5_85_ac_e7_89_88_e7_99_bc_e5_8b_95_e6_a9_9f_20Pioneer-10k": {
+   "x": 24,
+   "y": 48
+  },
+  "Project__Structure___e5_85_ac_e7_89_88GPS_e8_bf_bd_e8_b9_a4_e5_99_a8": {
+   "x": 372,
+   "y": 48
+  },
+  "Project__Structure___e5_85_ac_e7_89_88_e8_bb_8c_e9_81_93_e6_bb_91_e5_a1_8a": {
+   "x": 720,
+   "y": 48
+  },
+  "Project__Structure___e7_99_bc_e5_b0_84_e6_9e_b6": {
+   "x": 1068,
+   "y": 48
+  },
+  "Project__Structure___e5_a4_a7_e6_b0_a3_e9_a2_a8_e5_a0_b4_e7_92_b0_e5_a2_83": {
+   "x": 24,
+   "y": 144
+  },
+  "Project__Structure___e5_b0_84_e5_a0_b4_e4_ba_ba_e5_93_a1": {
+   "x": 372,
+   "y": 144
+  },
+  "Project__Structure___e7_84_a1_e7_b7_9a_e9_9b_bb_e9_a0_bb_e9_81_93": {
+   "x": 720,
+   "y": 144
+  },
+  "Project__Structure___e5_9c_98_e9_9a_8a_e6_93_8d_e4_bd_9c_e4_ba_ba_e5_93_a1": {
+   "x": 1068,
+   "y": 144
+  },
+  "Project__Structure___e5_9c_b0_e9_9d_a2_e7_ab_99": {
+   "x": 24,
+   "y": 228
+  },
+  "Project__Structure___e7_99_bc_e5_b0_84_e6_8c_87_e6_8f_ae_e5_ae_98": {
+   "x": 372,
+   "y": 228
+  },
+  "Project__Structure___e5_9b_9e_e6_94_b6_e4_ba_ba_e5_93_a1": {
+   "x": 720,
+   "y": 228
+  },
+  "Project__Structure___e7_99_bc_e5_b0_84_e8_a8_b1_e5_8f_af_e5_af_a9_e6_9f_a5_e5_a7_94_e5_93_a1": {
+   "x": 1068,
+   "y": 228
+  },
+  "Project__Risks___e8_a7_b8_e6_b0_b4_e4_b8_8b_e9_99_8d_e7_8e_87_e8_b6_85_e9_81_8e_2012_20m_2fs": {
+   "x": 24,
+   "y": 312
+  },
+  "Project__Risks___e9_9b_a2_e6_9e_b6_e6_99_82_e5_8b_95_e6_85_8b_e7_a9_a9_e5_ae_9a_e5_ba_a6_e4_b8_8d_e8_b6_b3": {
+   "x": 372,
+   "y": 312
+  },
+  "Project__Risks___e9_9b_a2_e6_9e_b6_e9_80_9f_e5_ba_a6_e4_b8_8d_e8_b6_b3_e5_b0_8e_e8_87_b4_e9_a2_a8_e6_a8_99_e5_81_8f_e8_88_aa": {
+   "x": 720,
+   "y": 312
+  },
+  "Project__Risks___e5_85_a8_e7_ae_ad_e8_b6_85_e9_87_8d": {
+   "x": 1068,
+   "y": 312
+  },
+  "Project__Risks___e9_ab_98_e9_80_9f_e9_96_8b_e5_82_98_e9_80_a0_e6_88_90_e5_82_98_e5_85_b7_e6_88_96_e5_9b_ba_e5_ae_9a_e9_bb_9e_e6_90_8d_e5_a3_9e": {
+   "x": 24,
+   "y": 456
   }
  }
 }
