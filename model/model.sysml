@@ -2622,5 +2622,4 @@ package Project {
             @VerificationMethod { kind = VerificationMethodKind::test; }
         }
     }
-    #trace dependency from Project::Behavior::'總任務：RTC 2027 發射任務'::'運輸中保持結構完整' to Project::Behavior::'總任務：RTC 2027 發射任務';
 }
