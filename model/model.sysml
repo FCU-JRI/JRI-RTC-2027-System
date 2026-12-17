@@ -576,7 +576,7 @@ package Project {
         requirement <'MOE-013'> 'MOE-13 箭載影像時間涵蓋範圍' : MOE {
             doc /* 箭載影像應涵蓋發射至濺落的全程。 */
         }
-        requirement <'MOE-014'> 'MOE-14 地面影像涵蓋發射離架' : MOE {
+        requirement <'MOE-014'> '地面影像涵蓋發射離架' : MOE {
             doc /* 地面影像應涵蓋火箭發射離架的過程。量測方式：判定是／否。 */
         }
         requirement <'OBJ-012'> '每位核心成員皆完成所屬分系統的設計、製造與測試' : Objective {
@@ -926,7 +926,7 @@ package Project {
     #refinement dependency from Project::NGOs::'MOE-11 影像與加速度時間同步誤差' to Project::NGOs::'取回與影像時間同步的軸向加速度紀錄';
     #refinement dependency from Project::NGOs::'MOE-12 三軸紀錄時間涵蓋範圍' to Project::NGOs::'取回三軸角速度與橫向加速度紀錄';
     #refinement dependency from Project::NGOs::'MOE-13 箭載影像時間涵蓋範圍' to Project::NGOs::'取回發射至濺落的箭載影像';
-    #refinement dependency from Project::NGOs::'MOE-14 地面影像涵蓋發射離架' to Project::NGOs::'取得發射離架的地面影像';
+    #refinement dependency from Project::NGOs::'地面影像涵蓋發射離架' to Project::NGOs::'取得發射離架的地面影像';
     #derivation connection { end #derive ::> Project::NGOs::'每位核心成員皆完成所屬分系統的設計、製造與測試'; end #original ::> Project::NGOs::'讓成員完整經歷分系統的全生命週期'; }
     #refinement dependency from Project::NGOs::'完成技術文件的核心成員比例' to Project::NGOs::'每位核心成員皆完成所屬分系統的設計、製造與測試';
     #trace dependency from Project::NGOs::'專案全程不危及人員、公眾與場域' to Project::Stakeholders::'任務達成完全成功';
@@ -1892,7 +1892,7 @@ package Project {
     #derivation connection { end #derive ::> Project::Requirements::'三軸紀錄時間涵蓋'; end #original ::> Project::NGOs::'MOE-12 三軸紀錄時間涵蓋範圍'; }
     #derivation connection { end #derive ::> Project::Requirements::'三軸紀錄取樣率與量程'; end #original ::> Project::NGOs::'取回三軸角速度與橫向加速度紀錄'; }
     #derivation connection { end #derive ::> Project::Requirements::'箭載影像時間涵蓋'; end #original ::> Project::NGOs::'MOE-13 箭載影像時間涵蓋範圍'; }
-    #derivation connection { end #derive ::> Project::Requirements::'地面影像涵蓋離架'; end #original ::> Project::NGOs::'MOE-14 地面影像涵蓋發射離架'; }
+    #derivation connection { end #derive ::> Project::Requirements::'地面影像涵蓋離架'; end #original ::> Project::NGOs::'地面影像涵蓋發射離架'; }
     #derivation connection { end #derive ::> Project::NGOs::'火箭所有部件落海後全數回收'; end #original ::> Project::NGOs::'通過所有審查並符合法規與規範'; }
     #derivation connection { end #derive ::> Project::NGOs::'火箭不將有害物質帶入海洋'; end #original ::> Project::NGOs::'通過所有審查並符合法規與規範'; }
     #derivation connection { end #derive ::> Project::NGOs::'儲能裝置在上架前與打撈時處於安全狀態'; end #original ::> Project::NGOs::'全程處於已知且受控的安全狀態'; }
