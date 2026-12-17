@@ -567,7 +567,7 @@ package Project {
         requirement <'MOE-010'> 'MOE-10 軸向加速度量程飽和' : MOE {
             doc /* 點火至頂點期間的軸向加速度紀錄不應超出 ±16 g 量程。量測方式：檢查紀錄中是否出現飽和值。 */
         }
-        requirement <'MOE-011'> 'MOE-11 影像與加速度時間同步誤差' : MOE {
+        requirement <'MOE-011'> '影像與加速度時間同步誤差' : MOE {
             doc /* 影像與加速度紀錄的時間同步誤差應不大於半個影格間隔（240 fps 時約 2.1 ms，170 fps 時約 2.9 ms）。依據：PPC 計劃書式 (4-75)、(4-86)。 */
         }
         requirement <'MOE-012'> '三軸紀錄時間涵蓋範圍' : MOE {
@@ -923,7 +923,7 @@ package Project {
     #refinement dependency from Project::NGOs::'MOE-08 前衝影像時間涵蓋範圍' to Project::NGOs::'取回燃盡前後的液體前衝與撞擊後影像';
     #refinement dependency from Project::NGOs::'MOE-09 軸向加速度實際取樣率' to Project::NGOs::'取回與影像時間同步的軸向加速度紀錄';
     #refinement dependency from Project::NGOs::'MOE-10 軸向加速度量程飽和' to Project::NGOs::'取回與影像時間同步的軸向加速度紀錄';
-    #refinement dependency from Project::NGOs::'MOE-11 影像與加速度時間同步誤差' to Project::NGOs::'取回與影像時間同步的軸向加速度紀錄';
+    #refinement dependency from Project::NGOs::'影像與加速度時間同步誤差' to Project::NGOs::'取回與影像時間同步的軸向加速度紀錄';
     #refinement dependency from Project::NGOs::'三軸紀錄時間涵蓋範圍' to Project::NGOs::'取回三軸角速度與橫向加速度紀錄';
     #refinement dependency from Project::NGOs::'箭載影像時間涵蓋範圍' to Project::NGOs::'取回發射至濺落的箭載影像';
     #refinement dependency from Project::NGOs::'地面影像涵蓋發射離架' to Project::NGOs::'取得發射離架的地面影像';
@@ -1888,7 +1888,7 @@ package Project {
     #derivation connection { end #derive ::> Project::Requirements::'前衝影像視野'; end #original ::> Project::NGOs::'MOE-08 前衝影像時間涵蓋範圍'; }
     #derivation connection { end #derive ::> Project::Requirements::'軸向加速度取樣率'; end #original ::> Project::NGOs::'MOE-09 軸向加速度實際取樣率'; }
     #derivation connection { end #derive ::> Project::Requirements::'軸向加速度量程'; end #original ::> Project::NGOs::'MOE-10 軸向加速度量程飽和'; }
-    #derivation connection { end #derive ::> Project::Requirements::'影像與加速度時間同步'; end #original ::> Project::NGOs::'MOE-11 影像與加速度時間同步誤差'; }
+    #derivation connection { end #derive ::> Project::Requirements::'影像與加速度時間同步'; end #original ::> Project::NGOs::'影像與加速度時間同步誤差'; }
     #derivation connection { end #derive ::> Project::Requirements::'三軸紀錄時間涵蓋'; end #original ::> Project::NGOs::'三軸紀錄時間涵蓋範圍'; }
     #derivation connection { end #derive ::> Project::Requirements::'三軸紀錄取樣率與量程'; end #original ::> Project::NGOs::'取回三軸角速度與橫向加速度紀錄'; }
     #derivation connection { end #derive ::> Project::Requirements::'箭載影像時間涵蓋'; end #original ::> Project::NGOs::'箭載影像時間涵蓋範圍'; }
