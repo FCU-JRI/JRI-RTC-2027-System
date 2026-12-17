@@ -14,6 +14,8 @@
     "anomaly",
     "closeout"
   ],
-  "manual": {},
+  "manual": {
+    "mdr.vv-plan": true
+  },
   "signoffs": []
 }
